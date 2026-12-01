@@ -30,9 +30,17 @@
     </a>
     <img src="https://img.shields.io/badge/Backend-Go%201.26-00ADD8?logo=go&style=flat-square" alt="Go">
     <img src="https://img.shields.io/badge/WebUI-React%2019-61DAFB?logo=react&style=flat-square" alt="React">
-    <img src="https://img.shields.io/badge/License-GPL--3.0-blue?style=flat-square" alt="License">
+    <img src="https://img.shields.io/badge/License-Non--Commercial-red?style=flat-square" alt="License">
   </p>
 </div>
+
+> [!WARNING]
+> **仅供技术研究与交流，严禁任何形式的商业化使用。**
+>
+> - 本项目仅用于个人学习、技术研究与协议兼容性验证，**不得**用于对外售卖、付费订阅、按量计费 API 转售、SaaS 托管收费，或其他任何直接、间接的营利行为。
+> - 本项目不附带、也不授予任何上游服务的访问授权。使用者必须自行取得合法授权，并自行遵守上游服务条款、所在地法律法规与平台规则。
+> - 因使用、修改或分发本项目所产生的一切后果与法律责任，由使用者自行承担，作者与贡献者不承担任何责任。
+> - 完整条款见 [LICENSE](./LICENSE)。
 
 ## 一、项目简介
 
@@ -279,29 +287,32 @@ docker compose logs -f qwen2api
 
 [![Star History Chart](https://api.star-history.com/svg?repos=YuJunZhiXue/qwen2API&type=Timeline)](https://www.star-history.com/#YuJunZhiXue/qwen2API&Timeline)
 
-### 2. 开源协议
+### 2. 授权范围
 
-本项目采用 [GPL-3.0 License](./LICENSE) 开源协议。
+本项目源码公开，**仅为技术研究与交流目的提供**，采用非商业授权。
 
-**您可以自由地：**
+**允许：**
 
-- ✅ 使用、复制、修改和分发本软件。
-- ✅ 用于个人、自托管或商业场景。
-- ✅ 在遵循 GPL-3.0 的前提下发布修改版本。
+- ✅ 个人学习、阅读源码、本地调试。
+- ✅ 技术研究、协议兼容性验证、安全分析。
+- ✅ 在非营利的内部环境中自托管使用。
+- ✅ 在保留版权声明与本授权条款的前提下，非商业性地分发修改版本。
 
-**但需要：**
+**禁止：**
 
-- 📋 保留原始版权声明和开源协议。
-- 📋 标明对原始代码的修改。
-- 📋 分发衍生作品时遵循 GPL-3.0 的开源要求。
+- ❌ 任何形式的商业化使用，包括对外售卖、付费订阅、按量计费 API 转售、付费 SaaS 托管。
+- ❌ 以本项目为核心构建收费产品或收费服务。
+- ❌ 移除或修改本项目的版权声明与非商业限制条款。
+
+完整条款见 [LICENSE](./LICENSE)。
 
 ### 3. 免责声明
 
-- 本项目为**免费开源**项目，不保证绝对完善无误。
-- 本项目是自托管协议转换网关，请自行评估部署环境、账号风险和使用方式。
-- 使用前请自行确认所在地法律、平台规则和上游账号政策。
-- 严禁公开泄露真实账号 token、Cookie、密码或下游 API Key。
-- 如发现安全问题，请优先通过私密渠道反馈，避免公开敏感信息。
+- 本项目按「现状」提供，不附带任何明示或默示担保，不保证功能完整、服务稳定或结果正确。
+- 本项目不附带任何上游服务的账号、凭据或访问授权，使用者须自行取得合法授权。
+- 使用前请自行确认所在地法律法规、上游服务条款与平台规则；因违反上述规定产生的后果由使用者自行承担。
+- 作者与贡献者不对使用本项目造成的任何直接或间接损失承担责任。
+- 严禁公开泄露真实账号 token、Cookie、密码或下游 API Key。如发现安全问题，请优先通过私密渠道反馈。
 
 ### 4. 特别鸣谢
 

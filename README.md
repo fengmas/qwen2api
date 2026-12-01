@@ -30,9 +30,17 @@
     </a>
     <img src="https://img.shields.io/badge/Backend-Go%201.26-00ADD8?logo=go&style=flat-square" alt="Go">
     <img src="https://img.shields.io/badge/WebUI-React%2019-61DAFB?logo=react&style=flat-square" alt="React">
-    <img src="https://img.shields.io/badge/License-GPL--3.0-blue?style=flat-square" alt="License">
+    <img src="https://img.shields.io/badge/License-Non--Commercial-red?style=flat-square" alt="License">
   </p>
 </div>
+
+> [!WARNING]
+> **For technical study and exchange only. Any commercial use is strictly prohibited.**
+>
+> - This project is intended solely for personal learning, technical research, and protocol-compatibility verification. It must **not** be used for resale, paid subscriptions, metered API resale, paid SaaS hosting, or any other direct or indirect commercial gain.
+> - This project ships with no upstream service authorization and grants none. You must obtain your own lawful access and comply with upstream terms, local laws, and platform rules.
+> - You are solely responsible for all consequences and legal liability arising from use, modification, or distribution of this project. The authors and contributors accept no liability.
+> - See [LICENSE](./LICENSE) for the full terms.
 
 ## 一、项目简介 / Project Overview
 
@@ -273,16 +281,32 @@ Thanks to everyone who helps improve qwen2API.
 
 [![Star History Chart](https://api.star-history.com/svg?repos=YuJunZhiXue/qwen2API&type=Timeline)](https://www.star-history.com/#YuJunZhiXue/qwen2API&Timeline)
 
-### 2. License
+### 2. License Scope
 
-This project is released under the [GPL-3.0 License](./LICENSE).
+This source code is published for **technical study and exchange only**, under a non-commercial license.
+
+**Permitted:**
+
+- ✅ Personal learning, source-code reading, local debugging.
+- ✅ Technical research, protocol-compatibility verification, security analysis.
+- ✅ Non-profit internal self-hosting.
+- ✅ Non-commercial redistribution of modified versions that retain this notice.
+
+**Prohibited:**
+
+- ❌ Any commercial use, including resale, paid subscriptions, metered API resale, or paid SaaS hosting.
+- ❌ Building a paid product or paid service around this project.
+- ❌ Removing or altering the copyright notice or the non-commercial restriction.
+
+See [LICENSE](./LICENSE) for the full terms.
 
 ### 3. Disclaimer
 
-- This project is provided as an open-source self-hosted gateway.
-- Review your local laws, platform rules, and upstream account policies before deployment.
-- Do not publish or share real account tokens, cookies, passwords, or downstream API keys.
-- If you find a security issue, please avoid public secret disclosure and report it through a private channel first.
+- This project is provided "as is", without warranty of any kind, express or implied.
+- No upstream account, credential, or access authorization is included or granted.
+- You are responsible for verifying local laws, upstream terms of service, and platform rules before use.
+- The authors and contributors accept no liability for any direct or indirect damages arising from use of this project.
+- Do not publish or share real account tokens, cookies, passwords, or downstream API keys. Report security issues privately.
 
 ### 4. Acknowledgements
 
